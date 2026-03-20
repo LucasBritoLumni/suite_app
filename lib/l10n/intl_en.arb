@@ -1,0 +1,171 @@
+{
+  "@@locale": "en",
+  
+  "appName": "Suite - Card Games",
+  "@appName": {
+    "description": "Application name"
+  },
+  
+  "appVersion": "1.0.0",
+  "@appVersion": {
+    "description": "Application version"
+  },
+  
+  "confirm": "Confirm",
+  "@confirm": {
+    "description": "Confirmation button"
+  },
+  
+  "cancel": "Cancel",
+  "@cancel": {
+    "description": "Cancel button"
+  },
+  
+  "save": "Save",
+  "@save": {
+    "description": "Save button"
+  },
+  
+  "edit": "Edit",
+  "@edit": {
+    "description": "Edit button"
+  },
+  
+  "delete": "Delete",
+  "@delete": {
+    "description": "Delete button"
+  },
+  
+  "loading": "Loading...",
+  "@loading": {
+    "description": "Loading text"
+  },
+  
+  "error": "Error",
+  "@error": {
+    "description": "Error text"
+  },
+  
+  "success": "Success",
+  "@success": {
+    "description": "Success text"
+  },
+  
+  "addAllInformation": "Add all information",
+  "@addAllInformation": {
+    "description": "Message to add all information"
+  },
+  
+  "euNunca": "I never:",
+  "@euNunca": {
+    "description": "I Never game title"
+  },
+  
+  "app14": "Suite 14",
+  "@app14": {
+    "description": "Suite 14"
+  },
+  
+  "app69": "Suite 69",
+  "@app69": {
+    "description": "Suite 69 name"
+  },
+  
+  "app51": "Suite 51",
+  "@app51": {
+    "description": "Suite 51 name"
+  },
+  
+  "suiteGames": "Suite - Card Games",
+  "@suiteGames": {
+    "description": "Application title"
+  },
+  
+  "onboardingWelcomeTitle": "Welcome to Suite",
+  "@onboardingWelcomeTitle": {
+    "description": "First onboarding screen title"
+  },
+  
+  "onboardingWelcomeDescription": "Discover a new way to connect through the most fun and interactive card games.",
+  "@onboardingWelcomeDescription": {
+    "description": "First onboarding screen description"
+  },
+  
+  "onboardingSecondTitle": "Games for Everyone",
+  "@onboardingSecondTitle": {
+    "description": "Second onboarding screen title"
+  },
+  
+  "onboardingSecondDescription": "From couple games to parties with friends, we have the perfect game for every occasion.",
+  "@onboardingSecondDescription": {
+    "description": "Second onboarding screen description"
+  },
+  
+  "onboardingThirdTitle": "Special Moments",
+  "@onboardingThirdTitle": {
+    "description": "Third onboarding screen title"
+  },
+  
+  "onboardingThirdDescription": "Create unforgettable memories with our games that promote connection and fun.",
+  "@onboardingThirdDescription": {
+    "description": "Third onboarding screen description"
+  },
+  
+  "onboardingFourthTitle": "Complete Support",
+  "@onboardingFourthTitle": {
+    "description": "Fourth onboarding screen title"
+  },
+  
+  "onboardingFourthDescription": "We offer emotional and spiritual support to make your experience even more special.",
+  "@onboardingFourthDescription": {
+    "description": "Fourth onboarding screen description"
+  },
+  
+  "onboardingFifthTitle": "A Complete Journey",
+  "@onboardingFifthTitle": {
+    "description": "Fifth onboarding screen title"
+  },
+  
+  "onboardingFifthDescription": "Start your journey now and discover a world of possibilities through our games.",
+  "@onboardingFifthDescription": {
+    "description": "Fifth onboarding screen description"
+  },
+  
+  "hello": "Hello",
+  "@hello": {
+    "description": "Simple greeting"
+  },
+  
+  "greeting": "Welcome, {name}!",
+  "@greeting": {
+    "description": "Greeting with user name",
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "Maria"
+      }
+    }
+  },
+  
+  "welcome": "Welcome to {appName}",
+  "@welcome": {
+    "description": "Welcome message with app name",
+    "placeholders": {
+      "appName": {
+        "type": "String",
+        "example": "Suite"
+      }
+    }
+  },
+  
+  "itemCount": "{count, plural, =0{No items} =1{1 item} other{{count} items}}",
+  "@itemCount": {
+    "description": "Item counter with pluralization",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  }
+} 

@@ -1,0 +1,171 @@
+{
+  "@@locale": "pt",
+  
+  "appName": "Suite - Jogos de cartas",
+  "@appName": {
+    "description": "Nome do aplicativo"
+  },
+  
+  "appVersion": "1.0.0",
+  "@appVersion": {
+    "description": "Versão do aplicativo"
+  },
+  
+  "confirm": "Confirmar",
+  "@confirm": {
+    "description": "Botão de confirmação"
+  },
+  
+  "cancel": "Cancelar",
+  "@cancel": {
+    "description": "Botão de cancelamento"
+  },
+  
+  "save": "Salvar",
+  "@save": {
+    "description": "Botão de salvar"
+  },
+  
+  "edit": "Editar",
+  "@edit": {
+    "description": "Botão de editar"
+  },
+  
+  "delete": "Excluir",
+  "@delete": {
+    "description": "Botão de excluir"
+  },
+  
+  "loading": "Carregando...",
+  "@loading": {
+    "description": "Texto de carregamento"
+  },
+  
+  "error": "Erro",
+  "@error": {
+    "description": "Texto de erro"
+  },
+  
+  "success": "Sucesso",
+  "@success": {
+    "description": "Texto de sucesso"
+  },
+  
+  "addAllInformation": "Adicione todas as informações",
+  "@addAllInformation": {
+    "description": "Mensagem para adicionar todas as informações"
+  },
+  
+  "euNunca": "Eu nunca:",
+  "@euNunca": {
+    "description": "Título do jogo Eu Nunca"
+  },
+  
+  "app14": "Suite - Jogos de cartas",
+  "@app14": {
+    "description": "Nome do Suite - Jogos de cartas"
+  },
+  
+  "app69": "App 69",
+  "@app69": {
+    "description": "Nome do App 69"
+  },
+  
+  "app51": "App 51",
+  "@app51": {
+    "description": "Nome do App 51"
+  },
+  
+  "suiteGames": "Suite - Jogos de Cartas",
+  "@suiteGames": {
+    "description": "Título do aplicativo"
+  },
+  
+  "onboardingWelcomeTitle": "Bem-vindo ao Suite",
+  "@onboardingWelcomeTitle": {
+    "description": "Título da primeira tela do onboarding"
+  },
+  
+  "onboardingWelcomeDescription": "Descubra uma nova forma de se conectar através dos jogos de cartas mais divertidos e interativos.",
+  "@onboardingWelcomeDescription": {
+    "description": "Descrição da primeira tela do onboarding"
+  },
+  
+  "onboardingSecondTitle": "Jogos para Todos",
+  "@onboardingSecondTitle": {
+    "description": "Título da segunda tela do onboarding"
+  },
+  
+  "onboardingSecondDescription": "Desde jogos para casais até festas com amigos, temos o jogo perfeito para cada ocasião.",
+  "@onboardingSecondDescription": {
+    "description": "Descrição da segunda tela do onboarding"
+  },
+  
+  "onboardingThirdTitle": "Momentos Especiais",
+  "@onboardingThirdTitle": {
+    "description": "Título da terceira tela do onboarding"
+  },
+  
+  "onboardingThirdDescription": "Crie memórias inesquecíveis com nossos jogos que promovem conexão e diversão.",
+  "@onboardingThirdDescription": {
+    "description": "Descrição da terceira tela do onboarding"
+  },
+  
+  "onboardingFourthTitle": "Apoio Completo",
+  "@onboardingFourthTitle": {
+    "description": "Título da quarta tela do onboarding"
+  },
+  
+  "onboardingFourthDescription": "Oferecemos suporte emocional e espiritual para tornar sua experiência ainda mais especial.",
+  "@onboardingFourthDescription": {
+    "description": "Descrição da quarta tela do onboarding"
+  },
+  
+  "onboardingFifthTitle": "Uma Jornada Completa",
+  "@onboardingFifthTitle": {
+    "description": "Título da quinta tela do onboarding"
+  },
+  
+  "onboardingFifthDescription": "Comece sua jornada agora e descubra um mundo de possibilidades através dos nossos jogos.",
+  "@onboardingFifthDescription": {
+    "description": "Descrição da quinta tela do onboarding"
+  },
+  
+  "hello": "Olá",
+  "@hello": {
+    "description": "Saudação simples"
+  },
+  
+  "greeting": "Bem-vindo, {name}!",
+  "@greeting": {
+    "description": "Saudação com nome do usuário",
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "Maria"
+      }
+    }
+  },
+  
+  "welcome": "Bem-vindo ao {appName}",
+  "@welcome": {
+    "description": "Mensagem de boas-vindas com nome do app",
+    "placeholders": {
+      "appName": {
+        "type": "String",
+        "example": "Suite"
+      }
+    }
+  },
+  
+  "itemCount": "{count, plural, =0{Nenhum item} =1{1 item} other{{count} itens}}",
+  "@itemCount": {
+    "description": "Contador de itens com pluralização",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  }
+} 
